@@ -1,0 +1,4 @@
+window.LEDGER_CONFIG = {
+  BIN_ID:     '6b2880a526847e55ce674fbe',
+  MASTER_KEY: '$2a$10$JpgDFZBEcDkj5MKFtl2Oge7KbsCWtnMU.BXrzLdC1DvhU5a/lh1S6'
+};
